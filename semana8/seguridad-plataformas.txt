@@ -1,0 +1,6 @@
+Prácticas de seguridad para plataformas comunitarias:
+- No exponer datos personales de los usuarios
+- Proteger las contraseñas y credenciales de acceso
+- Usar conexiones seguras y cifradas
+- Registrar quién accede y qué modificaciones se hacen
+- Limitar el acceso solo a la información que cada persona necesita

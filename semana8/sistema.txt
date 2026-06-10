@@ -1,0 +1,11 @@
+Qué información muestra cada comando:
+ 
+-  pwd : Muestra la ubicación exacta donde nos encontramos dentro del sistema.
+-  ls : Lista todos los archivos y carpetas que existen en la carpeta actual.
+-  df -h : Informa sobre el espacio total, usado y disponible en el disco duro.
+-  free -h : Indica la cantidad de memoria RAM que está ocupada y la que queda libre.
+-  top : Muestra los procesos que se están ejecutando y cuántos recursos consumen.
+-  uname -a : Brinda datos del sistema operativo, su versión y la arquitectura del equipo.
+ 
+Por qué es útil conocer esta información al administrar un servidor:
+Es muy necesario porque nos permite vigilar el estado del equipo en todo momento. Podemos identificar rápidamente si se está agotando el espacio, si hay poca memoria o si algún programa está fallando. Esto ayuda a prevenir fallas, solucionar inconvenientes antes de que afecten el servicio y garantizar que la plataforma funcione de forma estable y continua para todos los usuarios.
